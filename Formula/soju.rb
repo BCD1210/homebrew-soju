@@ -1,10 +1,10 @@
 class Soju < Formula
   desc "Unified game library and Windows launchers for Apple Silicon"
   homepage "https://github.com/BCD1210/soju"
-  url "https://github.com/BCD1210/soju/archive/refs/tags/v1.14.73.tar.gz"
-  sha256 "d7b4fa625dd3b688ce0d8dcb568a06b83abb6c3ffb13df4501c0f0d2f62aa302"
+  url "https://github.com/BCD1210/soju/archive/refs/tags/v1.14.74.tar.gz"
+  sha256 "7b8c88d7e1a7a6c809bef28ba9d03ba456dfda8b67e4f42c1725ed453f4eed32"
   license "GPL-3.0-or-later"
-  version "1.14.73"
+  version "1.14.74"
 
   depends_on :macos
   depends_on arch: :arm64
